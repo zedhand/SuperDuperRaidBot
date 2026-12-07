@@ -9,7 +9,7 @@ attrs==26.1.0
 audioop-lts==0.2.2; python_version >= "3.13"
 discord.py==2.7.1
 frozenlist==1.8.0
-idna==3.20
+idna==3.21
 multidict==7.2.1; python_version >= "3.11"
 multidict==7.1.0; python_version < "3.11"   # 7.2 dropped Python 3.10
 propcache==0.5.4
